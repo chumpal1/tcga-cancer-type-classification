@@ -1,0 +1,13 @@
+# data (large; download it yourself, see README)
+data/
+*.tsv
+*.csv
+*.gz
+*.tar
+*.zip
+
+# python / notebook noise
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
